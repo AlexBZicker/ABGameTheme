@@ -1,0 +1,20 @@
+{
+    "$schema": "./node_modules/@pterodactyl/sdk/manifest.schema.json",
+    "id": "abgame",
+    "type": "theme",
+    "name": "ABGame",
+    "version": "1.0.0",
+    "requires": { "panel": "^2.0.0-dev", "sdk": ">=2.0.0 <3.0" },
+    "icon": "palette",
+    "description": "NookTheme look for Pterodactyl 2.0: top bar, icon sidebar, dark surfaces.",
+    "author": "AlexBZicker",
+    "ui": { "entry": "dist/client.js" },
+    "theme": {
+        "stylesheet": "dist/theme.css",
+        "schemes": ["dark"],
+        "settings": {
+            "active": { "type": "color", "label": "Active menu icon", "default": "#c72510", "token": "--abgame-active" },
+            "logo": { "type": "image", "label": "Logo", "help": "Shown in place of the panel name.", "token": "--brand-logo" }
+        }
+    }
+}
